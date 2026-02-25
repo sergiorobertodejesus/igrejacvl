@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% set title = "Novo cliente" %}
+
+{% block content %}
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <div class="h5 m-0">Nome Membro</div>
+    <a class="btn btn-sm btn-outline-secondary" href="/clientes">Voltar</a>
+  </div>
+
+  <form method="post" class="row g-3">
+    <div class="col-12">
+      <label class="form-label">Nome *</label>
+      <input class="form-control" name="nome" value="{{ nome }}" placeholder="Ex: Sérgio" autofocus>
+    </div>
+
+    <div class="col-12 col-md-6">
+      <label class="form-label">Email</label>
+      <input class="form-control" name="email" value="{{ email }}" placeholder="nome@dominio.com">
+    </div>
+
+    <div class="col-12 col-md-6">
+      <label class="form-label">WhatsApp</label>
+      <input class="form-control" name="whatsapp" value="{{ whatsapp }}" placeholder="(11) 99999-9999">
+    </div>
+
+    <div class="col-12 d-flex gap-2">
+      <button class="btn btn-primary" type="submit">Salvar</button>
+      <a class="btn btn-outline-secondary" href="/clientes">Cancelar</a>
+    </div>
+  </form>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% set title = "Home" %}
+
+{% block content %}
+  <div class="d-flex justify-content-between align-items-start mb-3">
+    <div>
+      <div class="h4 m-0">Painel</div>
+      <div class="muted">Acesso rápido às funções do sistema.</div>
+    </div>
+    <span class="badge rounded-pill text-bg-dark border" style="border-color: rgba(255,255,255,.12) !important;">
+      online
+    </span>
+  </div>
+
+  <div class="row g-3">
+    <div class="col-12 col-md-6">
+      <div class="p-3 border rounded-3" style="border-color: rgba(255,255,255,.10) !important; background: rgba(15,23,42,.55);">
+        <div class="fw-bold mb-1">Clientes</div>
+        <div class="smallhint mb-3">Listar, buscar, ordenar e exportar CSV.</div>
+        <a class="btn btn-primary btn-sm" href="/clientes">Abrir lista</a>
+        <a class="btn btn-outline-secondary btn-sm ms-2" href="/clientes/exportar.csv">Exportar CSV</a>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+      <div class="p-3 border rounded-3" style="border-color: rgba(255,255,255,.10) !important; background: rgba(15,23,42,.55);">
+        <div class="fw-bold mb-1">Cadastro</div>
+        <div class="smallhint mb-3">Criar um novo Membro com email e WhatsApp.</div>
+        <a class="btn btn-primary btn-sm" href="/clientes/novo">Novo Membro</a>
+      </div>
+    </div>
+  </div>
+{% endblock %}
